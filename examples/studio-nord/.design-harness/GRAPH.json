@@ -1,0 +1,82 @@
+{
+  "tasks": [
+    {
+      "id": "T-001",
+      "requirements": [
+        "R-001"
+      ],
+      "dependencies": [],
+      "mandatory": true,
+      "status": "PENDING",
+      "files": [
+        "site/index.html",
+        "site/site.css",
+        "site/tokens.css"
+      ],
+      "acceptance": [
+        "C-001"
+      ],
+      "attempts": 0
+    },
+    {
+      "id": "T-002",
+      "requirements": [
+        "R-002"
+      ],
+      "dependencies": [
+        "T-001"
+      ],
+      "mandatory": true,
+      "status": "PENDING",
+      "files": [
+        "site/index.html",
+        "site/site.css",
+        "site/tokens.css"
+      ],
+      "acceptance": [
+        "C-002"
+      ],
+      "attempts": 0
+    },
+    {
+      "id": "T-003",
+      "requirements": [
+        "R-003"
+      ],
+      "dependencies": [
+        "T-001"
+      ],
+      "mandatory": true,
+      "status": "PENDING",
+      "files": [
+        "site/index.html",
+        "site/site.css",
+        "site/tokens.css"
+      ],
+      "acceptance": [
+        "C-003"
+      ],
+      "attempts": 0
+    },
+    {
+      "id": "T-004",
+      "requirements": [
+        "R-004"
+      ],
+      "dependencies": [
+        "T-001"
+      ],
+      "mandatory": true,
+      "status": "PENDING",
+      "files": [
+        "site/index.html",
+        "site/site.css",
+        "site/tokens.css"
+      ],
+      "acceptance": [
+        "C-004"
+      ],
+      "attempts": 0
+    }
+  ]
+}

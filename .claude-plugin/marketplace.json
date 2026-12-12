@@ -1,0 +1,15 @@
+{
+  "name": "roman-ai-os",
+  "owner": {
+    "name": "AI Builders Club"
+  },
+  "plugins": [
+    {
+      "name": "roman",
+      "source": "./plugins/roman",
+      "description": "Unified engineering harness",
+      "version": "2.0.0"
+    }
+  ],
+  "description": "ROMAN AI OS 2.0: un plugin Claude Code cu cinci comenzi (build, plan, review, overnight, help) și 10 module de proceduri."
+}

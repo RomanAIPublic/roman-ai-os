@@ -1,0 +1,40 @@
+{
+  "requirements": [
+    {
+      "id": "R-001",
+      "checks": [
+        "C-001"
+      ],
+      "mandatory": true,
+      "human_required": false,
+      "human_approved": false
+    },
+    {
+      "id": "R-002",
+      "checks": [
+        "C-002"
+      ],
+      "mandatory": true,
+      "human_required": false,
+      "human_approved": false
+    },
+    {
+      "id": "R-003",
+      "checks": [
+        "C-003"
+      ],
+      "mandatory": true,
+      "human_required": false,
+      "human_approved": false
+    },
+    {
+      "id": "R-004",
+      "checks": [
+        "C-004"
+      ],
+      "mandatory": true,
+      "human_required": true,
+      "human_approved": false
+    }
+  ]
+}

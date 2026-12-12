@@ -1,0 +1,2 @@
+# NOCTURNE / execute
+Citește resources/overnight/OVERNIGHT_MASTER.md și RUN_CONTRACT_TEMPLATE.md. Începe BOOTSTRAP read-only. Inventariază supervisorul extern, verifierul, watchdogul, limitele, worktree-ul, mecanismul de recuperare și politica Mac sleep. Dacă nu sunt configurate și testate, returnează BLOCKED cu plan. Nu porni /loop, /goal, procese nesupravegheate sau pmset din acest skill. După configurare, lansarea rămâne o acțiune explicită a utilizatorului prin supervisorul validat. Nu trata promptul ca mecanism de enforcement.

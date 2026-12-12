@@ -1,0 +1,4 @@
+# Overnight — mod avansat, opțional
+Copiază `OVERNIGHT_MASTER.md` în contextul Claude și cere BOOTSTRAP: inventar, arhitectură și plan read-only pentru supervisor, permisiuni, graf, checkpoint, verificator, cleanup și macOS sleep. Completează apoi `RUN_CONTRACT_TEMPLATE.md` și aprobă explicit configurarea. Nu porni noaptea înainte de testarea controlată a infrastructurii.
+
+Pachetele interactive cer aprobare înaintea modificărilor. Configurația Workflow OS setează Plan Mode și dezactivează Auto/Bypass. Ea nu este compatibilă automat cu un run unattended. Nu dezactiva protecțiile pentru a evita blocarea: proiectează și aprobă separat un profil izolat cu acces minimal, apoi testează-l. Acest director include promptul și contractul, nu un daemon, watchdog, hook de monitorizare sau launcher operațional. Workflow-ul de design `/wf-design-overnight` depinde de acea infrastructură.

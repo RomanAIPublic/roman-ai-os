@@ -1,0 +1,13 @@
+{
+  "requirements": [
+    {
+      "id": "R-001",
+      "mandatory": true,
+      "checks": [
+        "C-001"
+      ],
+      "human_required": true,
+      "human_approved": false
+    }
+  ]
+}

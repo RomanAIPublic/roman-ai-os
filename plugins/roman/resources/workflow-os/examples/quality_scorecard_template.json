@@ -1,0 +1,18 @@
+{
+  "category": "software",
+  "critical_gates_passed": null,
+  "scores": {
+    "correctness": null,
+    "requirements": null,
+    "regression_security": null,
+    "maintainability": null,
+    "efficiency": null
+  },
+  "evidence": {
+    "correctness": "",
+    "requirements": "",
+    "regression_security": "",
+    "maintainability": "",
+    "efficiency": ""
+  }
+}

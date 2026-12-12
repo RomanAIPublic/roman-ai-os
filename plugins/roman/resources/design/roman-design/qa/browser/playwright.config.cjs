@@ -1,0 +1,2 @@
+const { defineConfig } = require('@playwright/test');
+module.exports = defineConfig({testDir: '.', testMatch:'*.spec.cjs', workers:1, retries:0, use:{baseURL:process.env.BASE_URL||'http://127.0.0.1:8000',browserName:'chromium',deviceScaleFactor:1, reducedMotion:'reduce', locale:'ro-RO', colorScheme:'light'}, projects:[{name:'desktop',use:{viewport:{width:1440,height:900}}},{name:'mobile',use:{viewport:{width:390,height:844}}},{name:'tablet',use:{viewport:{width:768,height:1024}}}]});

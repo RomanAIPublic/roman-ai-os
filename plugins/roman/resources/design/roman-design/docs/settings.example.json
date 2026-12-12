@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash",
+      "Edit",
+      "Write"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)"
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+# BUILD + ADVERSARIAL QA — task prompt
+
+Execută numai schimbările aprobate în planul [ID/REFERINȚĂ]. Dacă aprobarea lipsește, rămâi read-only. Oferă BUILDER-ului context minim: target paths, contracte, acceptanță, limitări. Fiecare scriere va respecta permisiunile și hook-urile. După implementare, rulează testele aplicabile doar cu acordul necesar, colectează dovada exactă și cere QA CRITIC să verifice independent. Criticul returnează severitate + reproducere + fișiere, nu impresii. Permite o singură dezbatere bazată pe probe. Managerul emite ACCEPTED numai dacă testele și criteriile critice sunt acoperite. Raportează și NOT RUN.

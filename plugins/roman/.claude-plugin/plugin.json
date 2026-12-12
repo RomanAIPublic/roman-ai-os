@@ -1,0 +1,11 @@
+{
+  "name": "roman",
+  "version": "2.0.0",
+  "description": "Roman AI OS — five public entry points, modular engineering procedures",
+  "author": {
+    "name": "AI Builders Club"
+  },
+  "homepage": "https://github.com/RomanAIPublic/roman-ai-os",
+  "repository": "https://github.com/RomanAIPublic/roman-ai-os",
+  "license": "MIT"
+}

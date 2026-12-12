@@ -1,0 +1,1 @@
+date,task_id,workflow,level,model,elapsed_minutes,measured_input_tokens,measured_output_tokens,subagent_calls,approval_prompts,tests_passed,tests_failed,critical_defects,client_revision_count,first_pass_accepted,notes
